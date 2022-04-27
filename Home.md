@@ -1,5 +1,13 @@
 Initially created by [Smartzeug](https://www.youtube.com/channel/UC9GhECy9pXpEnzedm_w07wA) for his [Youtube series on Home Assistant](https://www.youtube.com/watch?v=g7-UNtsiipQ&list=PLPPAX6WUvrY-W05HuA36E0DyCD7Px9xv6)
 
+Please help out by adding more registers or even making this a custom component.
+
+## TODOs
+
+- [x] Add the working example from Smartzeug
+- [ ] [Create a HACS Custom Component](https://github.com/Tapematch/home-assistant-solaredge-modbus/tree/master/custom_components/solaredge_modbus)
+- [ ] Add all known addresses from the official docs
+
 ### configuration.yaml
 
 ```yaml
