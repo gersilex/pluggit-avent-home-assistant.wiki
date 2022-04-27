@@ -12,35 +12,35 @@ modbus:
     - name: Outdoor_T1 
       slave: 1
       address: 133 
-      unit_of_measurement: C
+      unit_of_measurement: °C
       count: 2
       data_type: float32
 
     - name: Supply_T2 
       slave: 1
       address: 135 
-      unit_of_measurement: C
+      unit_of_measurement: °C
       count: 2
       data_type: float32
 
     - name: Extract_T3 
       slave: 1
       address: 137 
-      unit_of_measurement: C
+      unit_of_measurement: °C
       count: 2
       data_type: float32
 
     - name: Exhaust_T4 
       slave: 1
       address: 139 
-      unit_of_measurement: C
+      unit_of_measurement: °C
       count: 2
       data_type: float32
 
     - name: RoomTemp_WirelesRemote_T5
       slave: 1
       address: 141 
-      unit_of_measurement: C
+      unit_of_measurement: °C
       count: 2
       data_type: float32
 
