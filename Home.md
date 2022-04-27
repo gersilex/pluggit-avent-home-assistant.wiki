@@ -5,8 +5,8 @@ Please help out by adding more registers or even making this a custom component.
 ## TODOs
 
 - [x] Add the working example from Smartzeug
-- [ ] [Create a HACS Custom Component](https://github.com/Tapematch/home-assistant-solaredge-modbus/tree/master/custom_components/solaredge_modbus)
 - [ ] Add all known addresses from the official docs
+- [ ] [Create a HACS Custom Component](https://github.com/Tapematch/home-assistant-solaredge-modbus/tree/master/custom_components/solaredge_modbus)
 
 ## Usage
 
