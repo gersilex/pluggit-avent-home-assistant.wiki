@@ -104,6 +104,12 @@ modbus:
       data_type: uint32
 ```
 
+### Service Calls to Control the Unit
+
+```yaml
+
+```
+
 Many more addresses (registers) can be taken from the offical docs of Pluggit: http://www.pluggit.com/fileserver/files/1413/609560454939420/21_08_2015_pluggit_uvc_controller_modbus_tcp_ip.pdf
 
 Please feel free to add more things here. This is a Wiki for a reason!
