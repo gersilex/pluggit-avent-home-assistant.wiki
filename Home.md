@@ -87,12 +87,37 @@ modbus:
 
 ### Service Calls to Control the Unit
 
+#### Start/End Summer Mode
+
+According to the docs there should be two discrete commands to turn the summer mode on or off. On my P310 both commands will toggle the state of the summer mode between on and off, no matter what the current status is. I analyzed the traffic from the Pluggit Android app and it actually always sends 0x8800 (End Summer Mode) every time. Looks like Pluggit changed something internally and didn't bother to update the documentation. For the sake of completeness I documented both Start and End actions below, but they behave the same. At least on my system.
+
+Note: Summer Mode is not the automatic bypass. Summer mode disables the Intake fan, to suck in air from opened windows, instead.
+
 ```yaml
+      # Start Summer Mode (Toggles Summer Mode)
+      service: modbus.write_register
+      data:
+        address: 168
+        hub: Pluggit
+        value:
+          - 0x0800
+          - 0
+
+      # End Summer Mode (Toggles Summer Mode)
+      service: modbus.write_register
+      data:
+        address: 168
+        hub: Pluggit
+        value:
+          - 0x8800
+          - 0
 
 ```
 
 Many more addresses (registers) can be taken from the official docs of Pluggit: http://www.pluggit.com/fileserver/files/1413/609560454939420/21_08_2015_pluggit_uvc_controller_modbus_tcp_ip.pdf
 
 - The registers are allocated from 0-15 instead of 1-16, so you need to subtract 1 from the register addresses in the documentation. You can also skip the "40" because they are ignored by the PLC of the Pluggit unit. All addresses above follow these conventions.
+
+You might need to write to the register minus one. So to write to register 169, write to register 168 instead. Use the decimal numbers from the official docs or use the hexadecimal numbers prepended with `0x`. See the examples above.
 
 Please feel free to add more things here. This is a Wiki for a reason!
