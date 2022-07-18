@@ -19,29 +19,37 @@ modbus:
   host: IP_ADDRESS_OF_VENTILLATION_UNIT
   port: 502
   sensors:
-    - name: Outdoor_T1 
+    - name: Outdoor_T1 //Außentemperatur 
       address: 133 
       unit_of_measurement: °C
       count: 2
       data_type: float32
+      device_class: temperature
+      slave: 1
 
-    - name: Supply_T2 
+    - name: Supply_T2 //Raumzuluft
       address: 135 
       unit_of_measurement: °C
       count: 2
       data_type: float32
+      device_class: temperature
+      slave: 1
 
-    - name: Extract_T3 
+    - name: Extract_T3 // Raumabluft
       address: 137 
       unit_of_measurement: °C
       count: 2
       data_type: float32
+      device_class: temperature
+      slave: 1
 
-    - name: Exhaust_T4 
+    - name: Exhaust_T4 //Außenabluft
       address: 139 
       unit_of_measurement: °C
       count: 2
       data_type: float32
+      device_class: temperature
+      slave: 1
 
     - name: RoomTemp_WirelesRemote_T5
       address: 141 
@@ -53,18 +61,24 @@ modbus:
       address: 198
       count: 1
       data_type: uint16
+      slave: 1
+      unit_of_measurement: status
 
     - name: Bypass_remaining_time
       address: 264
       unit_of_measurement: min
       count: 1
       data_type: uint16
+      slave: 1
+      unit_of_measurement: Minutes //Minuten
 
     - name: Fan_Level
       address: 323
       unit_of_measurement: Step 
       count: 2
       data_type: uint32
+      slave: 1
+      unit_of_measurement: step //Stufe
 
     - name: Fan1_Speed
       address: 101 
@@ -77,12 +91,36 @@ modbus:
       unit_of_measurement: rpm 
       count: 2
       data_type: float32
-      
+    
     - name: Filter_Remaining_Time
       address: 553 
       unit_of_measurement: days 
       count: 2
       data_type: uint32
+
+    - name: Pluggit VOC
+      address: 430 #40431
+      count: 1
+      data_type: uint16
+      #device_class: none
+      slave: 1
+      unit_of_measurement: ppm
+
+    - name: Pluggit Feuchte
+      address: 196 #40197
+      count: 1
+      data_type: uint16
+      device_class: humidity
+      slave: 1
+      unit_of_measurement: RH%
+
+    - name: Pluggit Modus
+      address: 472 #40473
+      count: 1
+      data_type: uint16
+      #device_class: none
+      slave: 1
+
 ```
 
 ### Service Calls to Control the Unit
