@@ -152,6 +152,32 @@ Note: Summer Mode is not the automatic bypass. Summer mode disables the Intake f
 
 ```
 
+
+#### Set Fan Speed manual 
+
+Create a manuel card in the lovelace dashboard. Then enter:
+```yaml
+show_name: false
+show_icon: true
+type: button
+show_state: true
+tap_action:
+  action: call-service
+  service: modbus.write_register
+  service_data:
+    address: 324
+    unit: 255
+    value:
+      - 1   # Here you can define the speed (0-4)
+      - 0
+    hub: pluggit
+  target: {}
+name: Pluggit Step 1
+icon: mdi:fan-speed-1
+icon_height: 30px
+
+```
+
 Many more addresses (registers) can be taken from the official docs of Pluggit: http://www.pluggit.com/fileserver/files/1413/609560454939420/21_08_2015_pluggit_uvc_controller_modbus_tcp_ip.pdf
 
 - The registers are allocated from 0-15 instead of 1-16, so you need to subtract 1 from the register addresses in the documentation. You can also skip the "40" because they are ignored by the PLC of the Pluggit unit. All addresses above follow these conventions.
