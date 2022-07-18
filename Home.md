@@ -1,5 +1,7 @@
 Initially created by [Smartzeug](https://www.youtube.com/channel/UC9GhECy9pXpEnzedm_w07wA) for his [Youtube series on Home Assistant](https://www.youtube.com/watch?v=g7-UNtsiipQ&list=PLPPAX6WUvrY-W05HuA36E0DyCD7Px9xv6)
 
+Information based on: https://community.home-assistant.io/t/pluggit-ventilation-unit-modbus/108284
+
 Please help out by adding more registers or even making this a custom component.
 
 ## TODOs
