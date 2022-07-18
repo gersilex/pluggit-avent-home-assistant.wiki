@@ -25,7 +25,6 @@ modbus:
       count: 2
       data_type: float32
       device_class: temperature
-      slave: 1
 
     - name: Supply_T2 //Raumzuluft
       address: 135 
@@ -33,7 +32,6 @@ modbus:
       count: 2
       data_type: float32
       device_class: temperature
-      slave: 1
 
     - name: Extract_T3 // Raumabluft
       address: 137 
@@ -41,7 +39,6 @@ modbus:
       count: 2
       data_type: float32
       device_class: temperature
-      slave: 1
 
     - name: Exhaust_T4 //Außenabluft
       address: 139 
@@ -49,7 +46,6 @@ modbus:
       count: 2
       data_type: float32
       device_class: temperature
-      slave: 1
 
     - name: RoomTemp_WirelesRemote_T5
       address: 141 
@@ -61,7 +57,6 @@ modbus:
       address: 198
       count: 1
       data_type: uint16
-      slave: 1
       unit_of_measurement: status
 
     - name: Bypass_remaining_time
@@ -69,16 +64,12 @@ modbus:
       unit_of_measurement: min
       count: 1
       data_type: uint16
-      slave: 1
-      unit_of_measurement: Minutes //Minuten
 
     - name: Fan_Level
       address: 323
       unit_of_measurement: Step 
       count: 2
       data_type: uint32
-      slave: 1
-      unit_of_measurement: step //Stufe
 
     - name: Fan1_Speed
       address: 101 
@@ -103,7 +94,6 @@ modbus:
       count: 1
       data_type: uint16
       #device_class: none
-      slave: 1
       unit_of_measurement: ppm
 
     - name: Pluggit Feuchte
@@ -111,7 +101,6 @@ modbus:
       count: 1
       data_type: uint16
       device_class: humidity
-      slave: 1
       unit_of_measurement: RH%
 
     - name: Pluggit Modus
@@ -119,7 +108,6 @@ modbus:
       count: 1
       data_type: uint16
       #device_class: none
-      slave: 1
 
 ```
 
