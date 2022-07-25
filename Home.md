@@ -21,31 +21,35 @@ modbus:
   host: IP_ADDRESS_OF_VENTILLATION_UNIT
   port: 502
   sensors:
-    - name: Outdoor_T1 //Außentemperatur 
-      address: 133 
+    - name: Outdoor_T1
+      address: 133
       unit_of_measurement: °C
       count: 2
+      precision: 2
       data_type: float32
       device_class: temperature
 
-    - name: Supply_T2 //Raumzuluft
-      address: 135 
+    - name: Supply_T2
+      address: 135
       unit_of_measurement: °C
       count: 2
+      precision: 2
       data_type: float32
       device_class: temperature
 
-    - name: Extract_T3 // Raumabluft
-      address: 137 
+    - name: Extract_T3
+      address: 137
       unit_of_measurement: °C
       count: 2
+      precision: 2
       data_type: float32
       device_class: temperature
 
-    - name: Exhaust_T4 //Außenabluft
-      address: 139 
+    - name: Exhaust_T4
+      address: 139
       unit_of_measurement: °C
       count: 2
+      precision: 2
       data_type: float32
       device_class: temperature
 
