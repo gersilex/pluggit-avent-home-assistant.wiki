@@ -1,4 +1,4 @@
-Initially created by [Smartzeug](https://youtu.be/gxsyW7G6K7g) for his [Youtube series on Home Assistant](https://www.youtube.com/watch?v=g7-UNtsiipQ&list=PLPPAX6WUvrY-W05HuA36E0DyCD7Px9xv6)
+Initially created by [Smartzeug](https://youtube.com/c/Smartzeug) for his [Youtube series on Home Assistant](https://youtu.be/gxsyW7G6K7g)
 
 Information based on: https://community.home-assistant.io/t/pluggit-ventilation-unit-modbus/108284
 
