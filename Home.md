@@ -144,6 +144,16 @@ Note: Summer Mode is not the automatic bypass. Summer mode disables the Intake f
           - 0x8800
           - 0
 
+      # Open / Close the Bypass
+      service: modbus.write_register
+      data:
+        address: 212
+        hub: Pluggit
+        value:
+          - 0 for close / 255 for open
+          - 0
+
+
 ```
 
 
